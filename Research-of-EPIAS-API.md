@@ -11,7 +11,7 @@ They provide a RESTful API that allows users to access real-time energy market d
 
 Overall, the EPIAS API can be a powerful tool for energy traders, analysts, and researchers who need real-time access to energy market data in Turkey.
 
- Their API: https://seffaflik.epias.com.tr/transparency/technical/tr/
+ Their API: https://seffaflik.epias.com.tr/transparency/technical/swagger.json
 we can reach its API via Postman. 
 
 
