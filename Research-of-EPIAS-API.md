@@ -13,6 +13,8 @@ Overall, the EPIAS API can be a powerful tool for energy traders, analysts, and 
 
  Their API: https://seffaflik.epias.com.tr/transparency/technical/swagger.json
 we can reach its API via Postman. 
+![image](https://user-images.githubusercontent.com/54595971/221933177-e34f0ba9-99f6-48bc-9e08-a9e8023b67fb.png)
+
 
 
 
