@@ -7,14 +7,14 @@
 * Users shall be able to log in.
 * Users shall be able to log out.
 * Users shall upload their profile photo.
-* The software shall be accessible via web browser.
-* If a user enters wrong email or password, log-in failure error shall be thrown.
+* The software shall be in web browser.
+* If a user enters wrong email or password, log-in failure error shall be shown.
 * When forget your password is clicked, an email will be sent to users.
 * The users shall be able to upload their profile picture.
 * Users shall upload their stories videos or photos.
 * Users shall select stories location.
 * Users shall enter the date of the story that they have shared.
-* Users shall be able to search with location and date parameters.
+* Users shall be able to search with location.
 * Users shall be able to comment on shared stories of other users.
 * when they are involved in others stories Users shall be notified.
 * Users shall be able to like the stories.
