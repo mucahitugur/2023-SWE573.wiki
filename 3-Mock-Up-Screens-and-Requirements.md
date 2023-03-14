@@ -4,11 +4,11 @@
 * The platform shall include a search function to help users quickly find information about specific places or topics.
 * The platform shall grant user privacy and security, including protecting personal information and preventing unauthorized access
 * Users shall be able to sign up with their email.
-* Users shall be able to log in.
-* Users shall be able to log out.
+* The system shall allow to users log in.
+* The system shall allow to users log out.
 * Users shall upload their profile photo.
 * when they are involved in others stories Users shall be notified.
-* The software shall be in web browser.
+* The system shall be available in web browser.
 * The users shall be able to upload their profile picture.
 * Users shall upload their stories videos or photos.
 * Users shall select stories location.
