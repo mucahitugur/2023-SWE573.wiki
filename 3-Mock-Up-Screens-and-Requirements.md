@@ -1,7 +1,6 @@
 # Requirements 
 * The platform shall provide historical information about places including the different summer resorts, beaches, and cafes mentioned in the story.
 * The platform shall have a visually appealing and interactive representation of places, including images, videos, and virtual tours.
-* The platform shall allow users to engage with the content, share their experiences, and leave feedback.
 * The platform shall include a search function to help users quickly find information about specific places or topics.
 * The platform shall grant user privacy and security, including protecting personal information and preventing unauthorized access
 * Users shall be able to sign up with their email.
