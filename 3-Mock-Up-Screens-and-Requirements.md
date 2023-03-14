@@ -11,12 +11,9 @@
 * If a user enters wrong email or password, log-in failure error shall be thrown.
 * If a user forgets their password, they can click "forget your password" to get their passwords via e-mail.
 * When "forget your password" is clicked, an email will be sent to users.
-* Users shall choose their username.
 * The users shall be able to upload their profile picture.
 * Users shall upload their stories videos or photos.
 * Users shall select stories location.
-* Posts shall contain a content, location, and date information.
-* Users shall be able to add labels to their stories.
 * Users shall enter the date of the story that they have shared.
 * Users shall be able to search with location and date parameters.
 * Users shall be able to comment on shared stories of other users.
