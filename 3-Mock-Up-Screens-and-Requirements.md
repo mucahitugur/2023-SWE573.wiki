@@ -9,8 +9,7 @@
 * Users shall upload their profile photo.
 * The software shall be accessible via web browser.
 * If a user enters wrong email or password, log-in failure error shall be thrown.
-* If a user forgets their password, they can click "forget your password" to get their passwords via e-mail.
-* When "forget your password" is clicked, an email will be sent to users.
+* When forget your password is clicked, an email will be sent to users.
 * The users shall be able to upload their profile picture.
 * Users shall upload their stories videos or photos.
 * Users shall select stories location.
