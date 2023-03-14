@@ -21,7 +21,7 @@
 * Users shall enter the date of the story that they have shared.
 * Users shall be able to search with location and date parameters.
 * Users shall be able to comment on shared stories of other users.
-* Users shall be notified when they are involved in others stories.
+* when they are involved in others stories Users shall be notified.
 * Users shall be able to like the stories.
 
 # Home Page
