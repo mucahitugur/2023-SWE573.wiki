@@ -17,9 +17,15 @@
 * Users shall be able to comment on shared stories of other users.
 * Users shall be able to like the stories.
 
-# Home Page
-![image](https://user-images.githubusercontent.com/54595971/224815572-32342334-1e02-41fa-917b-269a40251a0e.png)
+# Login Page
+![Login page](https://user-images.githubusercontent.com/54595971/226445062-6f3c8a44-b001-4e07-a84b-b5d11ea8c310.png)
+
 # Sign Up Page
-![image](https://user-images.githubusercontent.com/54595971/224815679-ca56d588-479f-4ac3-a6c3-0f7f932f7445.png)
+![Signup Page](https://user-images.githubusercontent.com/54595971/226445162-22d95eef-e70f-4da5-9cea-4bac12ab6417.png)
+
 # Profile Page
-![image](https://user-images.githubusercontent.com/54595971/224815855-14185edc-a5d0-420f-bd24-01e4c6472600.png)
+
+![Profile Page](https://user-images.githubusercontent.com/54595971/226445201-86fb6fdc-9dc9-45f4-919f-e25c507f2c2e.PNG)
+# Home Page
+
+![Home](https://user-images.githubusercontent.com/54595971/226445373-e038a6fd-cecf-40ba-881f-f8607f6133f9.PNG)
