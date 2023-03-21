@@ -31,3 +31,6 @@
 # Home Page
 
 ![Home](https://user-images.githubusercontent.com/54595971/226445373-e038a6fd-cecf-40ba-881f-f8607f6133f9.PNG)
+# Search Page
+![Capture](https://user-images.githubusercontent.com/54595971/226658920-d48f3625-42e8-443e-9ced-e0b69f434bf6.PNG)
+
