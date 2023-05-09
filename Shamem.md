@@ -1,0 +1,1 @@
+Shamem is memory sharing app. It is written in Django.
