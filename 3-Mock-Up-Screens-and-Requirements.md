@@ -1,26 +1,26 @@
 # Functional Requirements 
 ## Profile
-FR1- Users shall choose unique user name
-FR2- Users shall create their profiles with their e-mails
-FR3-Users shall upload profile photo
-FR4- Users shall chose password least 8 characters
+* FR1- Users shall choose unique user name
+* FR2- Users shall create their profiles with their e-mails
+* FR3-Users shall upload profile photo
+* FR4- Users shall chose password least 8 characters
 ## Login
-FR5- Users shall login with their username and password
-FR6-Users shall logout
+* FR5- Users shall login with their username and password
+* FR6-Users shall logout
 ## Memory Creation
-FR7-Users shall upload their stories videos or photos.
-FR8-Users shall select memories location from Map with writing location name.
-FR-9 Users shall select memories location from Map with pinning
-FR-10- Users shall select timeline of the memory
-FR-11 Users shall write tags to memories
-FR12- Users shall write title for memories
+* FR7-Users shall upload their stories videos or photos.
+* FR8-Users shall select memories location from Map with writing location name.
+* FR-9 Users shall select memories location from Map with pinning
+* FR-10- Users shall select timeline of the memory
+* FR-11 Users shall write tags to memories
+* FR12- Users shall write title for memories
 ## Memory Response
-FR13- Users shall comment other users memories
-FR14- Users shall like other users memories
+* FR13- Users shall comment other users memories
+* FR14- Users shall like other users memories
 ## Search
-FR15-Users shall search posts by location
-FR16-Users shall search posts with date
-FR-17 Users shall search other users
+* FR15-Users shall search posts by location
+* FR16-Users shall search posts with date
+* FR-17 Users shall search other users
 
 # Non-Functional Requirements
 * NF-1-The system shall be available in Chrome browser.
