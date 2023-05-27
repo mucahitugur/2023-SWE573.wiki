@@ -1,22 +1,32 @@
 # Functional Requirements 
-* FR-1-The platform shall provide historical information about places including the different summer resorts, beaches, and cafes mentioned in the story.
-* FR-2-The platform shall have a visually appealing and interactive representation of places, including images, videos, and virtual tours.
-* FR-3-The platform shall include a search function to help users quickly find information about specific places or topics.
-* FR-4-Users shall be able to sign up with their email.
-* FR-5-The system shall allow to users log in.
-* FR-6-The system shall allow to users log out.
-* FR-7-Users shall upload their profile photo.
-* FR-8-when they are involved in others stories Users shall be notified.
-* FR-9-Users shall upload their stories videos or photos.
-* FR-10-Users shall select stories location.
-* FR-11-Users shall enter the date of the story that they have shared.
-* FR-12-Users shall be able to search with location.
-* FR-13-Users shall be able to comment on shared stories of other users.
-* FR-14-Users shall be able to like the stories.
+## Profile
+FR1- Users shall choose unique user name
+FR2- Users shall create their profiles with their e-mails
+FR3-Users shall upload profile photo
+FR4- Users shall chose password least 8 characters
+## Login
+FR5- Users shall login with their username and password
+FR6-Users shall logout
+## Memory Creation
+FR7-Users shall upload their stories videos or photos.
+FR8-Users shall select memories location from Map with writing location name.
+FR-9 Users shall select memories location from Map with pinning
+FR-10- Users shall select timeline of the memory
+FR-11 Users shall write tags to memories
+FR12- Users shall write title for memories
+## Memory Response
+FR13- Users shall comment other users memories
+FR14- Users shall like other users memories
+## Search
+FR15-Users shall search posts by location
+FR16-Users shall search posts with date
+FR-17 Users shall search other users
+
 # Non-Functional Requirements
-* NF-1-The platform shall grant user privacy and security, including protecting personal information and preventing unauthorized access
-* NF-2-The system shall be available in web browser.
+* NF-1-The system shall be available in Chrome browser.
 * NF-3- The system shall use PostgreSQL.
+
+
 
 
 # Login Page
