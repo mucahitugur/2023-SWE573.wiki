@@ -1,0 +1,1 @@
+ We met on 27 5 2023 to go over deployed solution. Discussed the features and repo.
